@@ -1,0 +1,22 @@
+✔ checkIn: đồng bộ trước, rồi transition CHECK_IN theo mã với actor từ req.user (2.3921ms)
+✔ checkOut: transition CHECK_OUT theo mã (0.3622ms)
+✔ lỗi nghiệp vụ từ service (404 sai mã, 409 sai trạng thái) được giữ nguyên để errorHandler trả đúng mã (0.8685ms)
+✔ sync lỗi tạm thời không chặn check-in (transition vẫn kiểm giờ trong transaction) (0.6632ms)
+✔ service chưa triển khai: lỗi NOT_IMPLEMENTED đi tiếp, không gọi transition (0.238ms)
+✔ body chỉ nhận đúng {code} định dạng BK-XXXXXXXXXX (2.2323ms)
+✔ POST /admin/check-in và /admin/check-out: thiếu Origin 403; có Origin nhưng chưa có phiên thì không vào handler (135.5563ms)
+✔ job: lượt đang chạy thì lượt sau bị bỏ qua, xong rồi chạy lại được (0.8892ms)
+✔ job: chuyển now (chỉ để test) xuống service, không truyền khi production (0.5055ms)
+✔ job: lỗi một lượt được log, không dừng; lượt sau vẫn chạy (0.6637ms)
+✔ job: service NOT_IMPLEMENTED thì log một lần và tự dừng scheduler (11.097ms)
+✔ job: chạy đúng mỗi 60 giây, start lặp không tạo timer thứ hai, stop dừng hẳn (2.476ms)
+✔ HTTP lifecycle starts the minute job and drains an active pass on shutdown (7.1078ms)
+✔ UI distinguishes an early arrival from an invalid booking code (0.4024ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1615.7972
