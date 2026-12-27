@@ -1,0 +1,38 @@
+[
+  {
+    "id": "TC-UR-01",
+    "name": "Ngày đặt cuối cửa sổ +7",
+    "status": "PASS",
+    "actual": "Ngày +7 được chấp nhận (hàm checkDate)."
+  },
+  {
+    "id": "TC-UR-02",
+    "name": "Check-in đúng giờ bắt đầu",
+    "status": "PASS",
+    "actual": "CONFIRMED → IN_USE tại start."
+  },
+  {
+    "id": "TC-UR-03",
+    "name": "Check-in sớm 1 giây",
+    "status": "PASS",
+    "actual": "INVALID_TIME tại start−1 giây."
+  },
+  {
+    "id": "TC-UR-04",
+    "name": "Check-in tại phút 15",
+    "status": "PASS",
+    "actual": "INVALID_STATE tại start+15 phút."
+  },
+  {
+    "id": "TC-UR-05",
+    "name": "Thẻ phòng có đơn của chính sinh viên",
+    "status": "FAIL",
+    "actual": "SSR hiển thị “ở một phòng khác” ngay cả khi cờ thuộc phòng đang hiển thị."
+  },
+  {
+    "id": "TC-UR-06",
+    "name": "Đối chiếu số route và lịch chỗ trống",
+    "status": "FAIL",
+    "actual": "Registry: 14 route; tài liệu ghi 13 route; có /student/calendar."
+  }
+]
